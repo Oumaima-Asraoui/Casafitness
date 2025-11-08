@@ -1,227 +1,298 @@
-*{
+/* ================= Global ================= */
+* {
     box-sizing: border-box;
 }
-:root{
-    --blueColor:#5585b5;
-    --yellowColor:rgb(255, 238, 124);
+
+:root {
+    --blueColor: #5585b5;
+    --yellowColor: rgb(255, 238, 124);
 }
-::selection{
-    background-color: rgb(255, 238, 124);
+
+::selection {
+    background-color: var(--yellowColor);
     color: rgb(79, 78, 82);
 }
-.home{
-    height: 100%;
+
+/* Police globale moderne */
+.home {
     width: 100%;
     display: flex;
     flex-direction: column;
-    font-family: "Parkinsans", sans-serif;
+    font-family: 'Poppins', sans-serif;
 }
-.home .image-container-one{
+
+/* ================= Section 1 ================= */
+.home .image-container-one {
     position: relative;
     top: 80px;
 }
-.home .image-container-one .overlay-text-div{
+
+.home .image-container-one img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.home .image-container-one .overlay-text-div {
     position: absolute;
     top: 150px;
     left: 60px;
     font-size: 50px;
+    font-weight: 700;
+    letter-spacing: 1px;
     color: white;
     width: 500px;
-    font-weight: bold;
-    font-style: italic;
+    font-style: normal;
 }
-.home .image-container-one .overlay-text-div span{
+
+.home .image-container-one .overlay-text-div span {
     color: rgb(255, 221, 0);
 }
-.home .image-container-one .overlay-text-p{
+
+.home .image-container-one .overlay-text-p {
     position: absolute;
     top: 350px;
     left: 40px;
-    font-size: 25px;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.6;
     color: white;
     width: 450px;
-    font-style: italic;
+    font-style: normal;
 }
-.home .image-container-one .overlay-text-p span{
-    font-weight: bold;
+
+.home .image-container-one .overlay-text-p span {
+    font-weight: 600;
 }
-.image-container-tow{
+
+/* ================= Section 2 ================= */
+.image-container-tow {
     position: relative;
     margin-top: 40px;
 }
-.image-container-tow .numberclub{
+
+.image-container-tow img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.image-container-tow .numberclub {
     position: absolute;
     top: 100px;
     left: 100px;
     font-size: 80px;
-    font-weight: bold;
+    font-weight: 700;
+    letter-spacing: 2px;
     width: 900px;
     height: 150px;
-    font-style:italic ;
-    align-items: center;
     color: rgb(56, 55, 59);
+    font-style: normal;
 }
-.image-container-tow .numberclub span{
+
+.image-container-tow .numberclub span {
     padding-left: 30px;
     color: rgb(255, 221, 0);
 }
-.image-container-tow .infoclub{
+
+.image-container-tow .infoclub {
     position: absolute;
     top: 350px;
     left: 100px;
     width: 700px;
     font-size: 22px;
-    font-style: italic;
+    font-weight: 400;
+    line-height: 1.5;
     color: rgb(56, 55, 59);
+    font-style: normal;
 }
-.image-container-tow .infoclub span{
-    font-weight: bold;
+
+.image-container-tow .infoclub span {
+    font-weight: 600;
 }
-.image-container-tree{
+
+/* ================= Section 3 ================= */
+.image-container-tree {
     position: relative;
     margin-top: -6px;
 }
-.image-container-tree .numberclub{
+
+.image-container-tree img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.image-container-tree .numberclub {
     position: absolute;
     top: 50px;
     right: -140px;
-    color: rgb(255, 221, 0);
     font-size: 80px;
-    font-weight: bold;
+    font-weight: 700;
+    letter-spacing: 2px;
     width: 800px;
     height: 100px;
-    font-style:italic ;
-    align-items: center;
+    font-style: normal;
+    color: rgb(255, 221, 0);
 }
-.image-container-tree .numberclub span{
+
+.image-container-tree .numberclub span {
     color: rgb(255, 255, 255);
     font-size: 85px;
 }
-.image-container-tree .infoclub{
+
+.image-container-tree .infoclub {
     position: absolute;
     top: 300px;
     right: -10px;
     width: 620px;
     font-size: 22px;
+    font-weight: 400;
+    line-height: 1.5;
     color: white;
-    font-style: italic;
+    font-style: normal;
 }
-.image-container-four{
+
+/* ================= Section 4 - Articles ================= */
+.image-container-four {
     position: relative;
     background-color: rgb(227, 227, 227);
     width: 100%;
     display: flex;
-    padding-top: 60px;
-    padding-bottom: 70px;
     flex-direction: column;
     align-items: center;
+    padding-top: 60px;
+    padding-bottom: 70px;
 }
-.image-container-four .title{
-   padding:20px 10px;
+
+.image-container-four .title {
+    padding: 20px 10px;
 }
-.image-container-four .title div{
+
+.image-container-four .title div {
     text-align: center;
-    font-weight: bold;
-    font-style:italic;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 1px;
 }
-.image-container-four .title hr{
+
+.image-container-four .title hr {
     width: 100%;
     height: 3px;
     margin-top: 15px;
     background-color: rgb(255, 221, 0);
     border: none;
 }
-.image-container-four .title .bold{
+
+.image-container-four .title .bold {
+    font-family: 'Montserrat', sans-serif;
     font-size: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
     color: rgb(56, 55, 59);
 }
-.image-container-four .title .yellow{
+
+.image-container-four .title .yellow {
+    font-family: 'Montserrat', sans-serif;
     font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 1px;
     color: rgb(234, 204, 10);
 }
-.image-container-four .articls{
+
+.image-container-four .articls {
     display: flex;
-    padding: 0px 40px;
     justify-content: space-around;
     width: 100%;
+    padding: 0 40px;
 }
-.image-container-five{
+
+/* ================= Section 5 - Video ================= */
+.image-container-four iframe {
+    width: 100%;
+    max-width: 1400px;
+    height: 705px;
+    display: block;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+/* ================= Section 6 - Newsletter ================= */
+.image-container-five {
     background-color: aliceblue;
     height: 400px;
 }
+
+/* ================= Responsive ================= */
 @media (max-width: 900px) {
-    .image-container-one .overlay-text-div{
+    .image-container-one .overlay-text-div {
         font-size: 40px !important;
     }
-    .home .image-container-one .overlay-text-p{
+    .image-container-one .overlay-text-p {
         top: 300px;
         left: 40px;
         font-size: 20px;
     }
-
-    .image-container-tow .numberclub{
+    .image-container-tow .numberclub {
         top: 50px;
         font-size: 70px;
         height: 100px;
     }
-    .image-container-tow .infoclub{
+    .image-container-tow .infoclub {
         top: 300px;
     }
-
-    .image-container-tree .numberclub{
+    .image-container-tree .numberclub {
         top: 50px;
         left: 30px;
         color: rgb(255, 255, 255);
     }
-    .image-container-tree .numberclub span{
+    .image-container-tree .numberclub span {
         color: rgb(255, 221, 0);
     }
-    .image-container-tree .infoclub{
+    .image-container-tree .infoclub {
         left: 30px;
     }
-    .image-container-four{
+    .image-container-four {
         padding-bottom: 10px;
     }
-
-    .image-container-four .articls{
-           flex-direction: column;
-           align-items: center;
-
+    .image-container-four .articls {
+        flex-direction: column;
+        align-items: center;
     }
 }
-@media (max-width: 670px){
-    .image-container-one .overlay-text-div{
-        font-size: 40px !important;
+
+@media (max-width: 670px) {
+    .image-container-one .overlay-text-div {
+        font-size: 35px !important;
     }
-    .home .image-container-one .overlay-text-p{
+    .image-container-one .overlay-text-p {
         top: 300px;
         left: 10px;
     }
-
-    .image-container-tow .numberclub{
+    .image-container-tow .numberclub {
         top: 50px;
         font-size: 50px;
         width: 80%;
         height: 100px;
         left: 10px;
-
     }
-    .image-container-tow .infoclub{
+    .image-container-tow .infoclub {
         top: 200px;
         left: 10px;
         width: 100%;
     }
-
-    .image-container-tree .numberclub{
+    .image-container-tree .numberclub {
         top: 50px;
         left: 10px;
         color: rgb(255, 255, 255);
     }
-    .image-container-tree .numberclub span{
+    .image-container-tree .numberclub span {
         color: rgb(255, 221, 0);
     }
-    .image-container-tree .infoclub{
+    .image-container-tree .infoclub {
         left: 10px;
-
     }
-  }
+}
